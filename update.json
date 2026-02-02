@@ -1,0 +1,14 @@
+{
+    "name": "TITAN IPTV System",
+    "slug": "titan-iptv-system",
+    "version": "5.4.2",
+    "author": "TITAN",
+    "homepage": "https://nordsiptv.com",
+    "requires": "5.0",
+    "tested": "6.4",
+    "requires_php": "7.4",
+    "last_updated": "2026-02-02",
+    "download_url": "https://nordsiptv.com/titan-updates/titan-iptv-system.zip",
+    "description": "<p>Professional IPTV Management System with Xtream Codes API.</p><ul><li>Server Management</li><li>User/Line Management</li><li>Stream Management</li><li>Reseller System</li><li>VOD & Series</li><li>Full Xtream Codes API</li></ul>",
+    "changelog": "<h4>5.4.2</h4><ul><li>Simplified auto-update system</li><li>Better error messages</li><li>Check Update link on plugins page</li></ul>"
+}
